@@ -1,0 +1,6 @@
+{
+  "name": "۵ شب در مدرسه سجاد",
+  "description": "بازی ماجراجویی و ترسناک سه‌بعدی پنج شب در مدرسه سجاد با بازیکن ارتقایافته، مخفی‌کاری، سیستم مهارت‌ها و پنج پایان مختلف.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
